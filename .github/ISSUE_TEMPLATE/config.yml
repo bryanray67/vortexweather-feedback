@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & Discussion
+    url: https://github.com/bryanray67/vortexweather-feedback/discussions
+    about: Ask questions or start a discussion with the community
+  - name: VortexWeather App
+    url: https://vortexweather.com
+    about: Visit VortexWeather
